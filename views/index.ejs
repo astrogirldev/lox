@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Водить.РФ</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="header">
+    <h1>Водить.РФ</h1>
+    <p>Курсы обучения вождению речного транспорта</p>
+</header>
+<nav class="nav">
+    <a href="/">Главная</a>
+    <a href="/register">Регистрация</a>
+    <a href="/login">Вход</a>
+    <a href="/cabinet">Личный кабинет</a>
+    <a href="/application">Оформить заявку</a>
+    <a href="/admin">Админ-панель</a>
+    <a href="/logout">Выход</a>
+</nav>
+<main class="container">
+    <h2>Добро пожаловать на портал «Водить.РФ»</h2>
+    <div class="slider">
+        <img class="active" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Катер">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Яхта">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Вода">
+        <img src="https://images.unsplash.com/photo-1528154291023-a6525fabe5b4" alt="Порт">
+    </div>
+    <p>Информационная система предназначена для записи пользователей на курсы обучения вождению речного транспорта.</p>
+    <p>Пользователь может зарегистрироваться, войти в личный кабинет, оформить заявку на обучение, выбрать вид транспорта, дату начала и способ оплаты.</p>
+    <p>Администратор просматривает заявки и изменяет их статус: «Новая», «Идет обучение», «Обучение завершено».</p>
+</main>
+<script>
+    const slides = document.querySelectorAll(".slider img");
+    let index = 0;
+    setInterval(() => {
+        slides[index].classList.remove("active");
+        index = (index + 1) % slides.length;
+        slides[index].classList.add("active");
+    }, 3000);
+</script>
+</body>
+</html>
